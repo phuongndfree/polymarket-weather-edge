@@ -1,0 +1,71 @@
+# Fill task-critical nulls before expensive experimentation. Values below are defaults,
+# not guarantees of novelty, safety thresholds, or universally optimal budgets.
+project_name: null
+task: null # classification, segmentation, detection, registration, reconstruction, restoration, other
+representation: null # 2d_grid, point_cloud, mesh, voxel, implicit_field, multi_view, other
+input_description: null
+target_description: null
+application_scope: null
+geometry:
+  coordinate_frame: null
+  units_and_resolution: null
+  nuisance_transformations: []
+  target_transformations: []
+  acquisition_and_noise: null
+  physical_constraints: []
+dataset:
+  local_path: null
+  version_or_checksum: null
+  independent_split_unit: null # object, scene, patient, sequence, etc.
+  train_manifest: null
+  development_manifest: null
+  confirmation_manifest: null
+  locked_test_manifest: null
+  external_dataset: null
+evaluation:
+  primary_metric: null
+  metric_direction: null # maximize/minimize
+  aggregation_protocol: null
+  target_value: null
+  minimum_meaningful_improvement: null
+  benchmark_sources: []
+  baselines: []
+  allowed_data_and_pretraining: null
+  secondary_metrics: []
+  predefined_stress_tests: []
+  final_seeds: [11, 23, 37, 51, 71]
+  final_test_policy: "Locked: no adaptive search after final evaluation; honor official benchmark rules."
+  transfer_required: false
+  runtime_or_memory_constraints: null
+scientific_goal:
+  minimum_novelty_level: N3
+  mechanism_must_be_isolated: true
+  target_failure_modes: []
+  independent_prior_art_review_required: true
+  independent_confirmation_required: true
+budget:
+  max_wall_time_hours: 12
+  max_gpu_hours: null
+  cpu_budget_percent: 85
+  ram_budget_percent: 80
+  vram_budget_percent: 90
+  paid_api_allowed: false
+  safe_thermal_monitoring: true
+  min_free_disk_gb: null
+  resource_values_note: "Configurable starting targets; measure hardware and enforce safe limits; never bypass protections."
+  exploration_share_initial: 0.3
+  allow_upload_data: false
+
+research_memory:
+  enabled: true
+  shared_root: null # user-authorized persistent local directory; null = project-local memory only
+  initial_retrieval_max_cards: 5
+  target_card_max_words: 250
+  fresh_exploration_min_share: 0.30 # starting default; revise with recorded rationale, never eliminate discovery
+  general_promotion_min_independent_cases: 2
+  revalidate_on_transfer: true
+  include_raw_datasets: false
+  include_credentials: false
+  include_locked_test_outputs: false
+  cross_case_benefit_audit: true
+  measure_tokens_if_available: true

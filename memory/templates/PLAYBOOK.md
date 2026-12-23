@@ -1,0 +1,12 @@
+# PLAYBOOK — <ID/version>
+- Status / scope / evidence IDs:
+- Trigger and prerequisites:
+- Inputs, output contract and dependencies:
+- Required diagnostics / acceptance criteria:
+- Steps with branch conditions (if observed evidence X, then do Y):
+- Budget, failure-safe and stopping conditions:
+- What can be automated in a script:
+- Tests / reproduction command and examples (authorized or synthetic only):
+- Known negative transfers and counterexamples:
+- Compare cost, quality and novelty to scratch workflow; mark unmeasured values:
+- History / superseded version:
