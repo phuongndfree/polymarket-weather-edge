@@ -1,0 +1,21 @@
+# Các thành phố market thời tiết phổ biến trên Polymarket.
+# unit: F (Độ F, thị trường Mỹ) hoặc C
+cities:
+  NYC:  { name: "New York City", lat: 40.7128,  lon: -74.0060, unit: F }
+  LAX:  { name: "Los Angeles",   lat: 34.0522,  lon: -118.2437, unit: F }
+  CHI:  { name: "Chicago",       lat: 41.8781,  lon: -87.6298, unit: F }
+  DEN:  { name: "Denver",        lat: 39.7392,  lon: -104.9903, unit: F }
+  MIA:  { name: "Miami",         lat: 25.7617,  lon: -80.1918, unit: F }
+  ATL:  { name: "Atlanta",       lat: 33.7490,  lon: -84.3880, unit: F }
+  DAL:  { name: "Dallas",        lat: 32.7767,  lon: -96.7970, unit: F }
+  SEA:  { name: "Seattle",       lat: 47.6062,  lon: -122.3321, unit: F }
+  LON:  { name: "London",        lat: 51.5074,  lon: -0.1278, unit: C }
+  PAR:  { name: "Paris",         lat: 48.8566,  lon: 2.3522, unit: C }
+
+# Ngưỡng rủi ro mặc định
+risk:
+  bankroll_usd: 1000
+  kelly_fraction: 0.25      # 1/4 Kelly
+  max_stake_pct: 0.02       # tối đa 2% bankroll / lệnh
+  min_edge: 0.05            # edge tối thiểu sau chi phí để vào lệnh
+  fee_slippage_buffer: 0.02 # cộng thêm chi phí ước lượng khi lọc edge
